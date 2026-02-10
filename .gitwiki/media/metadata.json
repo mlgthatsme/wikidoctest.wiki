@@ -24,6 +24,18 @@
       "updatedAt": "2026-02-10T09:45:07.994Z",
       "createdByUserId": "c64cf646-fca1-4681-89d2-638a192c49dc",
       "sha256": "a97be6aa6fe296ac1640a14de7123aa34750aeac7da36cd5a82663d1429511cf"
+    },
+    {
+      "id": "8069bb22-8c72-40a6-8a69-780fb066a373",
+      "path": "images/2026-02-10/screenshot-2025-11-09-at-70609-pm-0596e632.png",
+      "fileName": "Screenshot 2025-11-09 at 7.06.09 pm.png",
+      "mimeType": "image/png",
+      "size": 41643,
+      "alt": "Screenshot 2025 11 09 at 7.06.09 pm",
+      "createdAt": "2026-02-10T09:49:05.299Z",
+      "updatedAt": "2026-02-10T09:49:05.299Z",
+      "createdByUserId": "c64cf646-fca1-4681-89d2-638a192c49dc",
+      "sha256": "8451b583fd59d7f584170d71f84b6dc3f50039df22832f4ec076cced0d69e9c3"
     }
   ]
 }
