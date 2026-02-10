@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "b38d088e-d074-4a0a-ac51-0725da70b32b",
+      "path": ".gitwiki/media/2026-02-10/c720f185-ee8b-4ea8-852d-40767cf5ab44-bbe4c7ee.png",
+      "fileName": "c720f185-ee8b-4ea8-852d-40767cf5ab44.png",
+      "mimeType": "image/png",
+      "size": 961015,
+      "alt": "c720f185 ee8b 4ea8 852d 40767cf5ab44",
+      "createdAt": "2026-02-10T08:47:19.781Z",
+      "updatedAt": "2026-02-10T08:47:19.781Z",
+      "createdByUserId": "c64cf646-fca1-4681-89d2-638a192c49dc",
+      "sha256": "5eea21e8db06c91c58f49ab6c2f699d7c89e33e8b72455688e7990d4f068a42a"
+    }
+  ]
+}
