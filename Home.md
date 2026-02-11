@@ -3,7 +3,7 @@ Welcome to the wikidoctest wiki!
 This is a test edit.
 
 <!-- gitwiki:meta
-folderId: root
+parentPath: test
 page: Home
 description: 
 slug: home

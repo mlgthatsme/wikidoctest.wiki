@@ -1,11 +1,21 @@
 {
-  "version": 1,
-  "directories": [
+  "version": 2,
+  "pages": [
     {
-      "id": "aacdf390-6db9-4b45-9abe-8d4dde4bf922",
-      "name": "test",
-      "parentId": "root",
-      "icon": "mdi:flask-outline"
+      "pagePath": "test",
+      "parentPath": "",
+      "icon": "mdi:flask-outline",
+      "order": 10
+    },
+    {
+      "pagePath": "test/home",
+      "parentPath": "test",
+      "order": 10
+    },
+    {
+      "pagePath": "test/testing",
+      "parentPath": "test",
+      "order": 20
     }
   ]
 }
