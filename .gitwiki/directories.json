@@ -6,6 +6,11 @@
       "parentPath": "",
       "icon": "mdi:cloud-outline",
       "order": 10
+    },
+    {
+      "pagePath": "this-is-a-test/another-page",
+      "parentPath": "this-is-a-test",
+      "order": 10
     }
   ]
 }
