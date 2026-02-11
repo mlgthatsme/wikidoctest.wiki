@@ -11,6 +11,11 @@
       "pagePath": "this-is-a-test/another-page",
       "parentPath": "this-is-a-test",
       "order": 10
+    },
+    {
+      "pagePath": "this-is-a-test/another-page/another-one",
+      "parentPath": "this-is-a-test/another-page",
+      "order": 10
     }
   ]
 }
