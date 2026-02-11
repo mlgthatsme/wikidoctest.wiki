@@ -1,5 +1,7 @@
 # New Page
 
+ANother page!!!
+
 <!-- gitwiki:meta
 parentPath: this-is-a-test
 page: Another page
