@@ -8,6 +8,11 @@
       "order": 10
     },
     {
+      "pagePath": "welcome",
+      "parentPath": "",
+      "order": 20
+    },
+    {
       "pagePath": "this-is-a-test/another-page",
       "parentPath": "this-is-a-test",
       "order": 10
