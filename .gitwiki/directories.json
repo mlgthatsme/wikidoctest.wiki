@@ -4,6 +4,7 @@
     {
       "pagePath": "this-is-a-test",
       "parentPath": "",
+      "icon": "mdi:cloud-outline",
       "order": 10
     }
   ]
